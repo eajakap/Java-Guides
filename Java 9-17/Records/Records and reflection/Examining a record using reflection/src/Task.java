@@ -8,6 +8,15 @@ public class Task {
 
   public Optional<Map<String, Object>> getRecordValues(Object anObject)
       throws InvocationTargetException, IllegalAccessException {
-    /* TODO */
+    Class<?> objectClass = anObject.getClass();
+    if (!objectClass.isRecord()) {
+      return Optional.empty();
+    }
+
+    Map<String, Object> values = new HashMap<>();
+    for (RecordComponent component : objectClass.getRecordComponents()) {
+      values.put(component.getName(), component.getAccessor().invoke(anObject));
+    }
+    return Optional.of(values);
   }
 }

@@ -21,6 +21,6 @@ public class Main {
    }
 
    private static String showWhitespace(String input) {
-      return input.replace(' ', '·');
+      return input.replace(' ', '\u00B7');
    }
 }
