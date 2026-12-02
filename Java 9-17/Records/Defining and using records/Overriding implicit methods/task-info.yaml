@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/ArrayHolder.java
+    visible: true
+    placeholders:
+      - offset: 68
+        length: 43
+        placeholder_text: /* define your constructors/methods here */
+        initial_state:
+          length: 43
+          offset: 68
+        initialized_from_dependency: false
+        encrypted_possible_answer: uJQ2x7Hazdcw7J0+1aZ/mNRvPJYjq/bTA2IzNi1PVSD4AwOfhdnv9CjeyTqOoeDffq/5Eys3jyiu7a13XBnoFz7q9Uy27osWx6zvj+MW1duy/6gWwdqb9GA2QbBelZ8ejlMURBd82SSAu99Ej7xrkXXjnF2mWH0wzhV4TEDiNUwdXm3g5UtcwmG4XagPhdkAdz5Pg5/OIMnGr1C3rtRdJ8p+LarfX9nqqyPjcxYh5a3bbL4Ao1RYDY0Hfh5eq0G255PVZus1QPXsQfUS62XO0xZHP5AF9t+QNFRbQ/gZX5UOvBdziaRDCghZiVN9VJ7JwXDF3kkrFbBj5DMD3m0J85iWs2WfDns6nWn4+cUtUgXHgyPZUJ21qzNLmCSRFUJyPGw/H6qHifqEuk+lytz1ZRROGKgM2GzdVa5shO3YNmX95WYb0t/z4JdwwOllIGd6y2SDCfyLyCwXniW5ArR3Ey/sDDsFWGpqgQf0JjtcdicCDsaHX2gGPWr1vN8j1aC5eBir5okqNgGrywjVAbG9B9/fcx8qnbGp2ko7geQJL5APH7K1EDm81ysTo9Rk7A+vYpFsyXDuQrB6gSMqLfaYkACl+YvA0UhX/7umx4KGgKp+CaTDW7BRLd5QPrDDauMeX4MkDWHtUZkg1b3PgWiq0FJ7ptcQNpn/nk7TU4LKbJ8=
+        selected: false
+        status: Unchecked
+    learner_created: false
+status: Unchecked
+record: -1

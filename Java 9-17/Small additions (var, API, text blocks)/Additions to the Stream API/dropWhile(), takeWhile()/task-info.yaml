@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: src/Task.java
+    visible: true
+    placeholders:
+      - offset: 143
+        length: 27
+        placeholder_text: /* add stream operations */
+        initial_state:
+          length: 27
+          offset: 143
+        initialized_from_dependency: false
+        encrypted_possible_answer: /fAalvqdSc3AYeoypPEj2D1UvKnt5CmEn0IF1C1w00iP9LYASivpvLtbxxTDumCzdUS/WsZ5wYLV3DWSLJqTaAXqEbjeQ5kPSrAnrwwzd00035LuhQA+2AKoqmqqtBwlsCI04gX46chYrhsDMpLpSw==
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

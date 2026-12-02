@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/Range.java
+    visible: true
+    placeholders:
+      - offset: 42
+        length: 29
+        placeholder_text: /* define constructor here */
+        initial_state:
+          length: 29
+          offset: 42
+        initialized_from_dependency: false
+        encrypted_possible_answer: 6pYDUCyH5fno9XYThpm8yPNnzt/MHKaSLaNRcPNeZTPkpkD1KagSv05nSOsS8rYdBwe8G8soAO28eWHd31eOjKoEe0AWFWQO7Usls/Jtn2bhBgWLV/kfD591nv8fy1qtrAwikxARmnrV4o6f4eEz79UOvmqvtMR63u8RT1paVDTPqzVFKNgDcEQCL3cVkQVVsMF/FYeo7P/3dWTQiMKPfDSxM/uzo39U/JThJWzerLqLQ2q3sBEp1Og7vh9Fsis23kdDtnuxi+CG1dlVekY84g==
+        selected: false
+        status: Unchecked
+    learner_created: false
+status: Unchecked
+record: -1

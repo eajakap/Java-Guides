@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: src/Task.java
+    visible: true
+    placeholders:
+      - offset: 332
+        length: 10
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 332
+        initialized_from_dependency: false
+        encrypted_possible_answer: DHfFXYSV85x0MSBjNkPspR3g1Jh0mPOP0Z/qquidJrIZ2ql1HAjfXLkFia9N9z3ID82mNK+C5mbFRaT8mgKHAw8hHmg+tVxUfXzWXq0XLXWkaz0ceZCpNhr0uE+BeKsxmvlr3dlEYawftEPD2RR8PfLbSIedfgSzK9H08AjtuUdIHQk07txkcNC/oe+WPd5i5f+yh1lG3oHnYAcfLiNVXByh0wxGmiywIy3FfdL7RDlY8t0fbELNL2BA7+M0NJ4WAB6WiCbjv8CVWp4dzUxacRzpiBBfBkOYmrPPC7cC0P4pUdmqIH6E2hILtsD3BpjndbZ6TkI7PUbbUIiiY+ocHjmNkNWhr6ILOVDtAe4PYtKTPWBp9PV/CtS1z0lz1v8dbnZn5LZw4CJYarqhZjF4qBIy3lB4KhAZy/oz+FsjVk9Ob0GPnsuhbNjSJWS0DT+98atzUUhjD3o0TXDsdzR+8GmM/EdQ0G9mJ6kgdUtQzHXGE+SfMsfRvoI6uW0jH1hHkSqSOikpQi7r8487pzBxWWc0itvn19uTC9nPTOtt4s6Q8NTqLU5z0LoWxMs89JshsN/C3K6eVo6mZmMC5wGCkGGVdTQ8v95zj9iG79Wrfup5LhP9Ztc/M6OOf2igmUr2uRBBULOYYw6vaYIo4iRY1j5eSXo8skqFHuCmIW4MoRc=
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

@@ -1,0 +1,35 @@
+type: theory
+files:
+  - name: src/taxonomy/Vertebrate.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Human.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Fish.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/JawlessFish.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/CartilaginousFish.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/BonyFish.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Amphibian.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Mammal.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Reptile.java
+    visible: true
+    learner_created: false
+  - name: src/taxonomy/Bird.java
+    visible: true
+    learner_created: false
+status: Solved
+record: -1
+post_submission_on_open: true

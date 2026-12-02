@@ -1,0 +1,14 @@
+type: theory
+files:
+  - name: src/BookStore.java
+    visible: true
+    learner_created: false
+  - name: src/BookRepository.java
+    visible: false
+    learner_created: false
+  - name: src/Book.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1
+post_submission_on_open: true

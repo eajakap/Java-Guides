@@ -1,0 +1,54 @@
+type: edu
+files:
+  - name: src/PolymorphicMapper.java
+    visible: true
+    placeholders:
+      - offset: 1239
+        length: 40
+        placeholder_text: /* implement permitted subclass check */
+        initial_state:
+          length: 40
+          offset: 1239
+        initialized_from_dependency: false
+        encrypted_possible_answer: kWaS5OgLgYvFbsEDusyegl/BFlXKpdJgEGntaPHezg212Ii6ZHCIVoxD+Ufp9WpXj0eoNu2wZfuI6m2RNKQj69uwZdbV00mzXSAttdN5fRO6DOCc41UIJFNn4v3SrsGxR4ZHpWN2f6vH4kjZhr6hyG/T9qDop7uK7eSklUNg7R6jvIzsykl1S96HXapkUYHyxiayWsNn4xs+pmopGQ/E+Dls09EfHN481rYsfQDazKEQ3EejFR2J/PEOoFM0nibS0PSi8ExssgaTt9NqPp5U1xqXvsiCePJwYxKPqdf1rZNprPRm+aqoFnZD2KPuiuuZRGMAo8IAkZHoaUTx56Gbdeuv+dgR9wgJzTJhP3gNoOOXU3YliLSXoAwI76H38zP6KhfSWY/7vIbyfauKl1rXfxb1C/fykkdlQJH+maXootLA7G6CUMzeW4d6AjZ6CJJhugq7FyNLQvSrKqqfjxjRbaNqpoD+kZdwhLYB4oBjv0qQeGVBcD8uxmrFqsTbD9Yiy9JSygl2a9DxPl6za/2BWZmGMO2eCEpnMTTgycdfCMDnxkQxor3nGWF3VHu0vlycd5nLuqkWW6/3+NdWXbMNsA2Tu4gL6w5uXHVPDAAyJ+IdlFBeuQNC3qv5pP3LGOSY54g34LP7YJdEcAnWBTugjRBwhHQPE4tjsbymKFMYjE2p6I6Sd5tF5M24MvO01vp4
+        selected: false
+        status: Failed
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/dto/v1/ProductDto.java
+    visible: false
+    learner_created: false
+  - name: src/dto/v1/ComputerDto.java
+    visible: false
+    learner_created: false
+  - name: src/dto/v1/ChairDto.java
+    visible: false
+    learner_created: false
+  - name: src/core/Product.java
+    visible: false
+    learner_created: false
+  - name: src/core/Chair.java
+    visible: false
+    learner_created: false
+  - name: src/core/Computer.java
+    visible: false
+    learner_created: false
+  - name: src/dto/v1/NonSealedDto.java
+    visible: false
+    learner_created: false
+  - name: src/dto/v1/NonSealedChildDto.java
+    visible: false
+    learner_created: false
+  - name: src/core/NonSealed.java
+    visible: false
+    learner_created: false
+  - name: src/core/NonSealedChild.java
+    visible: false
+    learner_created: false
+  - name: src/MissingPolymorphicMappingException.java
+    visible: true
+    learner_created: false
+status: Failed
+record: -1

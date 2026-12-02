@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/Absolute.java
+    visible: true
+    placeholders:
+      - offset: 36
+        length: 42
+        placeholder_text: /* define compact canonical constructor */
+        initial_state:
+          length: 42
+          offset: 36
+        initialized_from_dependency: false
+        encrypted_possible_answer: UiiRqYaLN7sbzkzSVxdQUwzJ3Q9oAg3uVVoM23OdEYZTpyQnGemMlpCJ/uAQONlM+xg0fBOLep7aH1P2OQnZLA==
+        selected: false
+        status: Unchecked
+    learner_created: false
+status: Unchecked
+record: -1

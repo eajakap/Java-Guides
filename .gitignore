@@ -6,3 +6,8 @@ target/
 out/
 .vscode/
 .DS_Store
+
+# Gradle generated files
+.gradle/
+build/
+*.zip

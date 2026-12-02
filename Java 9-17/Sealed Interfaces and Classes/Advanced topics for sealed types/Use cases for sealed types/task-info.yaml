@@ -1,0 +1,38 @@
+type: theory
+files:
+  - name: src/Maybe.java
+    visible: true
+    learner_created: false
+  - name: src/either/Application.java
+    visible: true
+    learner_created: false
+  - name: src/either/OnlineApplication.java
+    visible: true
+    learner_created: false
+  - name: src/either/FormApplication.java
+    visible: true
+    learner_created: false
+  - name: src/either/Address.java
+    visible: false
+    learner_created: false
+  - name: src/messaging/Message.java
+    visible: true
+    learner_created: false
+  - name: src/messaging/OrderMessage.java
+    visible: true
+    learner_created: false
+  - name: src/messaging/OrderCreatedMessage.java
+    visible: true
+    learner_created: false
+  - name: src/messaging/OrderCanceledMessage.java
+    visible: true
+    learner_created: false
+  - name: src/messaging/Product.java
+    visible: false
+    learner_created: false
+  - name: src/messaging/AccountCreatedMessage.java
+    visible: true
+    learner_created: false
+status: Solved
+record: -1
+post_submission_on_open: true

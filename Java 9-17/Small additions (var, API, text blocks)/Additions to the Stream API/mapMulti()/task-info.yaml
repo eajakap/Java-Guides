@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: src/Task.java
+    visible: true
+    placeholders:
+      - offset: 171
+        length: 10
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 171
+        initialized_from_dependency: false
+        encrypted_possible_answer: qu1pMp6fspXnw5Mvr708m6Q88s4gemHGKBK1w0ktW1XA29Sb329s7Wnxr2cIgeV3P/ZmeZJG3GJ7uixIbQYxsHCHo2zr6OGLODGj2KVgeDnfA8YXV/PR/qJNKk3OiqiO
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

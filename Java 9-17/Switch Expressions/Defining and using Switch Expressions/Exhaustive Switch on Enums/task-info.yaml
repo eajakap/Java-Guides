@@ -1,0 +1,35 @@
+type: edu
+files:
+  - name: src/Task.java
+    visible: true
+    placeholders:
+      - offset: 748
+        length: 10
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 748
+        initialized_from_dependency: false
+        encrypted_possible_answer: Ks4nHsQcJMmglb5cwyZKNLidw3gfih+zK3yR6CR1ny42g5MEWwO4UyEP1rjyuBSh
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/Achievement.java
+    visible: true
+    placeholders:
+      - offset: 56
+        length: 29
+        placeholder_text: /* Add PLATINUM enum value */
+        initial_state:
+          length: 29
+          offset: 56
+        initialized_from_dependency: false
+        encrypted_possible_answer: jYT+elR7PpDUu8TBCka08w==
+        selected: false
+        status: Unchecked
+    learner_created: false
+status: Unchecked
+record: -1
